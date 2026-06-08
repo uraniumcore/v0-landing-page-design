@@ -118,6 +118,7 @@ export function Hero() {
               className="mt-8 flex flex-col items-center gap-3 sm:flex-row lg:justify-start"
             >
               <Button
+                nativeButton={false}
                 render={<a href="#start" />}
                 size="lg"
                 className="group rounded-full px-7 shadow-md"
@@ -126,6 +127,7 @@ export function Hero() {
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
               </Button>
               <Button
+                nativeButton={false}
                 render={<a href="#examples" />}
                 size="lg"
                 variant="outline"

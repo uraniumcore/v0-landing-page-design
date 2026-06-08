@@ -65,6 +65,7 @@ export function SiteNav() {
 
         <div className="hidden md:block">
           <Button
+            nativeButton={false}
             render={<a href="#start" />}
             className="rounded-full px-5 shadow-sm"
           >
@@ -101,6 +102,7 @@ export function SiteNav() {
               </a>
             ))}
             <Button
+              nativeButton={false}
               render={
                 <a href="#start" onClick={() => setOpen(false)} />
               }

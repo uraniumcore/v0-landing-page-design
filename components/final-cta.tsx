@@ -30,6 +30,7 @@ export function FinalCta() {
               </p>
               <div className="mt-9 flex justify-center">
                 <Button
+                  nativeButton={false}
                   render={<a href="#top" />}
                   size="lg"
                   variant="secondary"
